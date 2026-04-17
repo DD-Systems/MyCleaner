@@ -1,0 +1,29 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 21:40:33
+============================================================
+DD&Systems - Operation report
+============================================================
+Operacja: Trwa czyszczenie...
+Data: 2026-04-15 21:40:33
+Komputer: BOOK-P9LFFL2LV7
+Uzytkownik: Daniel
+
+Wynik:
+ - OPERACJA UDANA
+
+Komunikat:
+ - Czyszczenie zakończone. Zwolniono około: 179,46 MB
+
+Log:
+============================================================
+[21:40:13] DD&Systems started.
+[21:40:13] Dostępne moduły: Czyszczenie, Instalacja, Sieć, Wi-Fi, System, Windows Update, Diagnostyka.
+[21:40:13] Profil systemu: Windows 10
+[21:40:13] Tryb pracy: LIVE / zmiany w systemie sa wykonywane od razu.
+[21:40:13] Nie znaleziono zapisanych profili Wi-Fi.
+[21:40:33] Start czyszczenia plików tymczasowych...
+[21:40:33] Temp użytkownika: 169,46 MB
+[21:40:33] Windows Temp: 668,13 KB
+[21:40:33] Cache Windows Update: 0 B
+[21:40:33] Prefetch: 498,67 KB
+[21:40:33] Czyszczenie zakończone. Zwolniono około: 179,46 MB

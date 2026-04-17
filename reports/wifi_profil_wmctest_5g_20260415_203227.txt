@@ -1,0 +1,44 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 20:32:27
+============================================================
+DD&Systems - Wi-Fi profile details
+============================================================
+Profil: wmctest_5g
+
+Profile wmctest_5g on interface WiFi: 
+======================================================================= 
+Applied: All User Profile    
+Profile information 
+------------------- 
+    Version                : 1
+    Type                   : Wireless LAN
+    Name                   : wmctest_5g
+    Control options        : 
+        Connection mode    : Connect automatically
+        Network broadcast  : Connect only if this network is broadcasting
+        AutoSwitch         : Do not switch to other networks
+        MAC Randomization  : Disabled
+Connectivity settings 
+--------------------- 
+    Number of SSIDs        : 1
+    SSID name              : "wmctest_5g"
+    Network type           : Infrastructure
+    Radio type             : [ Any Radio Type ]
+    Vendor extension          : Not present
+Security settings 
+----------------- 
+    Authentication         : WPA2-Personal
+    Cipher                 : GCMP
+    Authentication         : WPA2-Personal
+    Cipher                 : CCMP
+    Security key           : Present
+Cost settings 
+------------- 
+    Cost                   : Unrestricted
+    Congested              : No
+    Approaching Data Limit : No
+    Over Data Limit        : No
+    Roaming                : No
+    Cost Source            : Default
+
+Uwaga: raport nie zawiera hasla sieci.

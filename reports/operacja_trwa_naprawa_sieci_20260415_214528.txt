@@ -1,0 +1,220 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 21:45:28
+============================================================
+DD&Systems - Operation report
+============================================================
+Operacja: Trwa naprawa sieci...
+Data: 2026-04-15 21:45:28
+Komputer: BOOK-P9LFFL2LV7
+Uzytkownik: Daniel
+
+Wynik:
+ - OPERACJA UDANA
+
+Komunikat:
+ - Naprawa sieci zakończona. Połaćzenie powinno wrócić do pracy.
+
+Log:
+============================================================
+[21:40:13] DD&Systems started.
+[21:40:13] Dostępne moduły: Czyszczenie, Instalacja, Sieć, Wi-Fi, System, Windows Update, Diagnostyka.
+[21:40:13] Profil systemu: Windows 10
+[21:40:13] Tryb pracy: LIVE / zmiany w systemie sa wykonywane od razu.
+[21:40:13] Nie znaleziono zapisanych profili Wi-Fi.
+[21:40:33] Start czyszczenia plików tymczasowych...
+[21:40:33] Temp użytkownika: 169,46 MB
+[21:40:33] Windows Temp: 668,13 KB
+[21:40:33] Cache Windows Update: 0 B
+[21:40:33] Prefetch: 498,67 KB
+[21:40:33] Czyszczenie zakończone. Zwolniono około: 179,46 MB
+[21:40:43] Info: winget upgrade --all aktualizuje zainstalowane programy z repozytoriów winget.
+[21:40:43] Bezpieczeństwo: zwykle jest to bezpieczne, ale częśc% aktualizacji moźe zamkn%ać uruchomione aplikacje, zmienić ich wersję lub wymagać restartu.
+[21:40:43] Start aktualizacji przez winget...
+[21:40:43] 
+[21:40:43] > winget upgrade --all --include-unknown --accept-source-agreements --accept-package-agreements
+[21:40:50] 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]    | 
+[21:40:50]    / 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]    | 
+[21:40:50]    / 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]    | 
+[21:40:50]    / 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]    | 
+[21:40:50]    / 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]    | 
+[21:40:50]    / 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]                                                                                                                         
+[21:40:50] Failed in attempting to update the source: winget
+[21:40:50] 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]                                                                                                                         
+[21:40:50] An unexpected error occurred while executing the command: 
+[21:40:50] InternetOpenUrl() failed.
+[21:40:50] 0x80072ee7 : unknown error
+[21:40:50] 
+[21:40:50] Aktualizacja przez winget zakończona.
+[21:41:15] Start naprawy sieci...
+[21:41:15] 
+[21:41:15] > netsh winsock reset
+[21:41:16] 
+[21:41:16] Sucessfully reset the Winsock Catalog.
+[21:41:16] You must restart the computer in order to complete the reset.
+[21:41:16] 
+[21:41:16] 
+[21:41:16] > netsh int ip reset
+[21:41:16] Resetting Compartment Forwarding, OK!
+[21:41:16] Resetting Compartment, OK!
+[21:41:16] Resetting Control Protocol, OK!
+[21:41:16] Resetting Echo Sequence Request, OK!
+[21:41:16] Resetting Global, OK!
+[21:41:16] Resetting Interface, OK!
+[21:41:16] Resetting Anycast Address, OK!
+[21:41:16] Resetting Multicast Address, OK!
+[21:41:16] Resetting Unicast Address, OK!
+[21:41:16] Resetting Neighbor, OK!
+[21:41:16] Resetting Path, OK!
+[21:41:16] Resetting Potential, OK!
+[21:41:16] Resetting Prefix Policy, OK!
+[21:41:16] Resetting Proxy Neighbor, OK!
+[21:41:16] Resetting Route, OK!
+[21:41:16] Resetting Site Prefix, OK!
+[21:41:16] Resetting Subinterface, OK!
+[21:41:16] Resetting Wakeup Pattern, OK!
+[21:41:16] Resetting Resolve Neighbor, OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , failed.
+[21:41:16] Odmowa dost─Öpu.
+[21:41:16] 
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Resetting , OK!
+[21:41:16] Restart the computer to complete this action.
+[21:41:16] 
+[21:41:16] 
+[21:41:16] > ipconfig /flushdns
+[21:41:16] 
+[21:41:16] Windows IP Configuration
+[21:41:16] 
+[21:41:16] Successfully flushed the DNS Resolver Cache.
+[21:41:16] 
+[21:41:16] > ipconfig /registerdns
+[21:41:19] 
+[21:41:19] Windows IP Configuration
+[21:41:19] 
+[21:41:19] Registration of the DNS resource records for all adapters of this computer has been initiated. Any errors will be reported in the Event Viewer in 15 minutes.
+[21:41:19] 
+[21:41:19] > netsh int ip reset
+[21:41:19] Resetting Compartment Forwarding, OK!
+[21:41:19] Resetting Compartment, OK!
+[21:41:19] Resetting Control Protocol, OK!
+[21:41:19] Resetting Echo Sequence Request, OK!
+[21:41:19] Resetting Global, OK!
+[21:41:19] Resetting Interface, OK!
+[21:41:19] Resetting Anycast Address, OK!
+[21:41:19] Resetting Multicast Address, OK!
+[21:41:19] Resetting Unicast Address, OK!
+[21:41:19] Resetting Neighbor, OK!
+[21:41:19] Resetting Path, OK!
+[21:41:19] Resetting Potential, OK!
+[21:41:19] Resetting Prefix Policy, OK!
+[21:41:19] Resetting Proxy Neighbor, OK!
+[21:41:19] Resetting Route, OK!
+[21:41:19] Resetting Site Prefix, OK!
+[21:41:19] Resetting Subinterface, OK!
+[21:41:19] Resetting Wakeup Pattern, OK!
+[21:41:19] Resetting Resolve Neighbor, OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , failed.
+[21:41:19] Odmowa dost─Öpu.
+[21:41:19] 
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Resetting , OK!
+[21:41:19] Restart the computer to complete this action.
+[21:41:19] 
+[21:45:24] 
+[21:45:24] Windows IP Configuration
+[21:45:24] 
+[21:45:24] No operation can be performed on Local Area Connection while it has its media disconnected.
+[21:45:24] An error occurred while renewing interface Ethernet : unable to contact your DHCP server. Request has timed out.
+[21:45:24] No operation can be performed on Local Area Connection* 1 while it has its media disconnected.
+[21:45:24] No operation can be performed on Bluetooth Network Connection while it has its media disconnected.
+[21:45:24] 
+[21:45:24] Unknown adapter WMC:
+[21:45:24] 
+[21:45:24]    Connection-specific DNS Suffix  . : 
+[21:45:24]    Link-local IPv6 Address . . . . . : fe80::c3ce:ae3a:e966:48b8%20
+[21:45:24]    IPv4 Address. . . . . . . . . . . : 10.2.252.5
+[21:45:24]    Subnet Mask . . . . . . . . . . . : 255.255.255.255
+[21:45:24]    Default Gateway . . . . . . . . . : 
+[21:45:24] 
+[21:45:24] Unknown adapter Local Area Connection:
+[21:45:24] 
+[21:45:24]    Media State . . . . . . . . . . . : Media disconnected
+[21:45:24]    Connection-specific DNS Suffix  . : 
+[21:45:24] 
+[21:45:24] Ethernet adapter Ethernet:
+[21:45:24] 
+[21:45:24]    Connection-specific DNS Suffix  . : 
+[21:45:24]    Link-local IPv6 Address . . . . . : fe80::974c:f96f:12dc:e0ca%14
+[21:45:24]    Autoconfiguration IPv4 Address. . : 169.254.161.43
+[21:45:24]    Subnet Mask . . . . . . . . . . . : 255.255.0.0
+[21:45:24]    Default Gateway . . . . . . . . . : 
+[21:45:24] 
+[21:45:24] Wireless LAN adapter Local Area Connection* 1:
+[21:45:24] 
+[21:45:24]    Media State . . . . . . . . . . . : Media disconnected
+[21:45:24]    Connection-specific DNS Suffix  . : 
+[21:45:24] 
+[21:45:24] Wireless LAN adapter Local Area Connection* 2:
+[21:45:24] 
+[21:45:24]    Media State . . . . . . . . . . . : Media disconnected
+[21:45:24]    Connection-specific DNS Suffix  . : 
+[21:45:24] 
+[21:45:24] Wireless LAN adapter WiFi:
+[21:45:24] 
+[21:45:24]    Connection-specific DNS Suffix  . : 
+[21:45:24]    Link-local IPv6 Address . . . . . : fe80::6658:a8fd:3022:bfaf%9
+[21:45:24]    IPv4 Address. . . . . . . . . . . : 192.168.18.45
+[21:45:24]    Subnet Mask . . . . . . . . . . . : 255.255.255.0
+[21:45:24]    Default Gateway . . . . . . . . . : 192.168.18.1
+[21:45:24] 
+[21:45:25] Ethernet adapter Bluetooth Network Connection:
+[21:45:25] 
+[21:45:25]    Media State . . . . . . . . . . . : Media disconnected
+[21:45:25]    Connection-specific DNS Suffix  . : 
+[21:45:28] 
+[21:45:28] Naprawa sieci zakończona. Połaćzenie powinno wrócić do pracy.

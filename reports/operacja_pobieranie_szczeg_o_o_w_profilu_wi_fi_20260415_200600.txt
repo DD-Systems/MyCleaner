@@ -1,0 +1,22 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 20:06:00
+============================================================
+DD&Systems - Operation report
+============================================================
+Operacja: Pobieranie szczeg%oło%w profilu Wi-Fi...
+Data: 2026-04-15 20:06:00
+Komputer: BOOK-P9LFFL2LV7
+Uzytkownik: Daniel
+
+Wynik:
+ - OPERACJA NIEUDANA
+
+Komunikat:
+ - Podaj nazwę sieci Wi-Fi do sprawdzenia.
+
+Log:
+============================================================
+[20:05:47] DD&Systems started.
+[20:05:47] Dostępne moduły: Czyszczenie, Instalacja, Sieć, System, Windows Update, Diagnostyka.
+[20:05:47] Profil systemu: Windows 10
+[20:05:47] Tryb pracy: LIVE / zmiany w systemie sa wykonywane od razu.

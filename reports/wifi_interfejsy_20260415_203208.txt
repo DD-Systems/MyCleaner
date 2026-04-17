@@ -1,0 +1,30 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 20:32:08
+============================================================
+DD&Systems - Wi-Fi interfaces
+============================================================
+There is 1 interface on the system: 
+    Name                   : WiFi
+    Description            : Intel(R) Wi-Fi 6E AX211 160MHz
+    GUID                   : 73d6edca-0694-46f3-ae42-e439e83ad2ad
+    Physical address       : e8:c8:29:f7:4b:ee
+    Interface type         : Primary
+    State                  : connected
+    SSID                   : WMC_Bulinki_5G
+    AP BSSID               : ec:7c:2c:32:23:14
+    Band                   : 5 GHz
+    Channel                : 44
+    Connected Akm-cipher   : [ akm = 00-0f-ac:02, cipher =  00-0f-ac:04 ]
+    Network type           : Infrastructure
+    Radio type             : 802.11ax
+    Authentication         : WPA2-Personal
+    Cipher                 : CCMP
+    Connection mode        : Auto Connect
+    Receive rate (Mbps)    : 1729
+    Transmit rate (Mbps)   : 1729
+    Signal                 : 87% 
+    Rssi                   : -52
+    Profile                : WMC_Bulinki_5G 
+    QoS MSCS Configured         : 0
+    QoS Map Configured          : 0
+    QoS Map Allowed by Policy   : 0

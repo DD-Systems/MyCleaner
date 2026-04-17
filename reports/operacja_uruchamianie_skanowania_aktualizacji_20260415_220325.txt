@@ -1,0 +1,26 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 22:03:25
+============================================================
+DD&Systems - Operation report
+============================================================
+Operacja: Uruchamianie skanowania aktualizacji...
+Data: 2026-04-15 22:03:25
+Komputer: BOOK-P9LFFL2LV7
+Uzytkownik: Daniel
+
+Wynik:
+ - OPERACJA NIEUDANA
+
+Komunikat:
+ - Nie udało się uruchomić skanowania Windows Update dla profilu Windows 11.
+
+Log:
+============================================================
+[22:00:45] DD&Systems started.
+[22:00:45] Dostępne moduły: Czyszczenie, Instalacja, Sieć, Wi-Fi, System, Windows Update, Diagnostyka.
+[22:00:45] Profil systemu: Windows 11
+[22:00:45] Tryb pracy: LIVE / zmiany w systemie sa wykonywane od razu.
+[22:00:45] Odswieźono listę profili Wi-Fi: 82 pozycji.
+[22:03:25] Nieudane polecenie: UsoClient StartScan
+[22:03:25] Nieudane polecenie: usoclient StartScan
+[22:03:25] Nieudane polecenie: wuauclt /detectnow

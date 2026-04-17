@@ -1,0 +1,7 @@
+﻿Raport profilu sieci
+============================================================
+Error formatting a string: Wartość indeksu (o wartości początkowej zero) musi być większa od zera lub równa zeru oraz mniejsza niż rozmiar listy argumentów..
+
+Error formatting a string: Wartość indeksu (o wartości początkowej zero) musi być większa od zera lub równa zeru oraz mniejsza niż rozmiar listy argumentów..
+
+Error formatting a string: Wartość indeksu (o wartości początkowej zero) musi być większa od zera lub równa zeru oraz mniejsza niż rozmiar listy argumentów..

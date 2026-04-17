@@ -1,0 +1,127 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 20:18:28
+============================================================
+DD&Systems - Wi-Fi profiles report
+============================================================
+Data: 2026-04-15 20:18:28
+
+Zapisane profile Wi-Fi:
+Profiles on interface WiFi:
+Group policy profiles (read only)
+---------------------------------
+    <None>
+User profiles
+-------------
+    All User Profile     : wmctest_5g
+    All User Profile     : Zuzia_Szymon_5G
+    All User Profile     : Xiaomi 14
+    All User Profile     : WMC_Z3_2.4GHz
+    All User Profile     : WMC_W3A_5G
+    All User Profile     : WMC_W16_5G
+    All User Profile     : WMC_Serwis_ONT
+    All User Profile     : WMC_Serwis_5G
+    All User Profile     : WMC_Serwis
+    All User Profile     : WMC_SIEMIANICE
+    All User Profile     : WMC_SALON_5G
+    All User Profile     : WMC_SALON
+    All User Profile     : WMC_S4
+    All User Profile     : WMC_RECEPCJA
+    All User Profile     : WMC_R6_5G
+    All User Profile     : WMC_P6B_5G
+    All User Profile     : WMC_P6B
+    All User Profile     : WMC_P66
+    All User Profile     : WMC_P13
+    All User Profile     : WMC_ONT 2
+    All User Profile     : WMC_ONT
+    All User Profile     : WMC_M16_5G
+    All User Profile     : WMC_K9
+    All User Profile     : WMC_K5_5G
+    All User Profile     : WMC_K5-ext
+    All User Profile     : WMC_K5
+    All User Profile     : WMC_K42
+    All User Profile     : WMC_K2013
+    All User Profile     : WMC_K2012
+    All User Profile     : WMC_K1_5G
+    All User Profile     : WMC_J17_II_5G
+    All User Profile     : WMC_J17_5G_II
+    All User Profile     : WMC_FOTOWOLTAIKA
+    All User Profile     : WMC_D7A_EXT
+    All User Profile     : WMC_D7A_5G
+    All User Profile     : WMC_D7A
+    All User Profile     : WMC_Bulinki2
+    All User Profile     : WMC_Bulinki_5G
+    All User Profile     : WMC_Bulinki
+    All User Profile     : WMC_Bociany
+    All User Profile     : WMC_Biblioteka
+    All User Profile     : WMC_B4_5G
+    All User Profile     : WMC_B215
+    All User Profile     : WMC_B137_5G
+    All User Profile     : WMC_B12_5G
+    All User Profile     : WMC_B12
+    All User Profile     : TP-Link_Extender
+    All User Profile     : TP-Link_E12E
+    All User Profile     : TP-LINK_40F13A
+    All User Profile     : T-Mobile_5G_HomeOffice_2.4GHz
+    All User Profile     : T-Mobile_5G_HomeOffice_2.4GH_EXT
+    All User Profile     : Sob├│tka_5G
+    All User Profile     : Sobotka_5G
+    All User Profile     : SALON
+    All User Profile     : Repeater_226F68
+    All User Profile     : RENAULT_GUEST_5G
+    All User Profile     : Ozga_Net_EXT
+    All User Profile     : Orange
+    All User Profile     : Motel Diana
+    All User Profile     : MWC_M32_5G
+    All User Profile     : Inteno_CB
+    All User Profile     : Inteno_C9
+    All User Profile     : Inteno_C8
+    All User Profile     : Inteno_B2
+    All User Profile     : Inteno_80
+    All User Profile     : Inteno_77
+    All User Profile     : Inteno_4B
+    All User Profile     : Inteno_38
+    All User Profile     : Inteno_35
+    All User Profile     : Inteno_08
+    All User Profile     : IT
+    All User Profile     : HotSpotWMC
+    All User Profile     : HUAWEI-EeD9
+    All User Profile     : HUAWEI-5G-g76h
+    All User Profile     : HUAWEI P30 lite
+    All User Profile     : HUAWEI P20
+    All User Profile     : HOTELSZYMBARK
+    All User Profile     : Gazownia
+    All User Profile     : Dom_Drewniany_Nr12
+    All User Profile     : Dom_Drewniany_Nr11
+    All User Profile     : CLOUDCAM_1cbfceafee2b
+    All User Profile     : ASUS
+
+Biezace polaczenie Wi-Fi:
+There is 1 interface on the system: 
+    Name                   : WiFi
+    Description            : Intel(R) Wi-Fi 6E AX211 160MHz
+    GUID                   : 73d6edca-0694-46f3-ae42-e439e83ad2ad
+    Physical address       : e8:c8:29:f7:4b:ee
+    Interface type         : Primary
+    State                  : connected
+    SSID                   : WMC_Bulinki_5G
+    AP BSSID               : ec:7c:2c:32:23:14
+    Band                   : 5 GHz
+    Channel                : 44
+    Connected Akm-cipher   : [ akm = 00-0f-ac:02, cipher =  00-0f-ac:04 ]
+    Network type           : Infrastructure
+    Radio type             : 802.11ax
+    Authentication         : WPA2-Personal
+    Cipher                 : CCMP
+    Connection mode        : Auto Connect
+    Receive rate (Mbps)    : 1729
+    Transmit rate (Mbps)   : 1729
+    Signal                 : 87% 
+    Rssi                   : -52
+    Profile                : WMC_Bulinki_5G 
+    QoS MSCS Configured         : 0
+    QoS Map Configured          : 0
+    QoS Map Allowed by Policy   : 0
+
+Uwaga:
+ - Raport pokazuje SSID i informacje serwisowe bez hasel.
+ - Dane pochodza z netsh wlan i sa bezpieczne do diagnostyki.

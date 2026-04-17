@@ -1,0 +1,350 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 21:35:47
+============================================================
+DD&Systems - Operation report
+============================================================
+Operacja: Trwa naprawa sieci...
+Data: 2026-04-15 21:35:47
+Komputer: BOOK-P9LFFL2LV7
+Uzytkownik: Daniel
+
+Wynik:
+ - OPERACJA UDANA
+
+Komunikat:
+ - Naprawa sieci zakończona. Warto rozwaźyć restart systemu.
+
+Log:
+============================================================
+[21:28:53] DD&Systems started.
+[21:28:53] Dostępne moduły: Czyszczenie, Instalacja, Sieć, Wi-Fi, System, Windows Update, Diagnostyka.
+[21:28:53] Profil systemu: Windows 10
+[21:28:53] Tryb pracy: LIVE / zmiany w systemie sa wykonywane od razu.
+[21:28:53] Odswieźono listę profili Wi-Fi: 82 pozycji.
+[21:29:00] Profil systemu: Windows 11
+[21:29:03] Profil systemu: Windows 7
+[21:29:06] Profil systemu: Windows 11
+[21:29:15] Start czyszczenia plików tymczasowych...
+[21:29:15] Temp użytkownika: 178,42 MB
+[21:29:15] Windows Temp: 6,39 MB
+[21:29:15] Cache Windows Update: 0 B
+[21:29:15] Prefetch: 6,93 MB
+[21:29:15] Czyszczenie zakończone. Zwolniono około: 206,67 MB
+[21:30:49] Start naprawy sieci...
+[21:30:49] 
+[21:30:49] > netsh winsock reset
+[21:30:49] 
+[21:30:49] Sucessfully reset the Winsock Catalog.
+[21:30:49] You must restart the computer in order to complete the reset.
+[21:30:49] 
+[21:30:49] 
+[21:30:49] > netsh int ip reset
+[21:30:49] Resetting Compartment Forwarding, OK!
+[21:30:49] Resetting Compartment, OK!
+[21:30:49] Resetting Control Protocol, OK!
+[21:30:49] Resetting Echo Sequence Request, OK!
+[21:30:49] Resetting Global, OK!
+[21:30:49] Resetting Interface, OK!
+[21:30:49] Resetting Anycast Address, OK!
+[21:30:49] Resetting Multicast Address, OK!
+[21:30:49] Resetting Unicast Address, OK!
+[21:30:49] Resetting Neighbor, OK!
+[21:30:49] Resetting Path, OK!
+[21:30:49] Resetting Potential, OK!
+[21:30:49] Resetting Prefix Policy, OK!
+[21:30:49] Resetting Proxy Neighbor, OK!
+[21:30:49] Resetting Route, OK!
+[21:30:49] Resetting Site Prefix, OK!
+[21:30:49] Resetting Subinterface, OK!
+[21:30:49] Resetting Wakeup Pattern, OK!
+[21:30:49] Resetting Resolve Neighbor, OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , failed.
+[21:30:49] Odmowa dost─Öpu.
+[21:30:49] 
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Resetting , OK!
+[21:30:49] Restart the computer to complete this action.
+[21:30:49] 
+[21:30:49] 
+[21:30:49] > ipconfig /release
+[21:30:49] 
+[21:30:49] Windows IP Configuration
+[21:30:49] 
+[21:30:49] No operation can be performed on Local Area Connection* 1 while it has its media disconnected.
+[21:30:49] No operation can be performed on Local Area Connection* 2 while it has its media disconnected.
+[21:30:49] No operation can be performed on Bluetooth Network Connection while it has its media disconnected.
+[21:30:49] 
+[21:30:49] Unknown adapter WMC:
+[21:30:49] 
+[21:30:49]    Connection-specific DNS Suffix  . : 
+[21:30:49]    Link-local IPv6 Address . . . . . : fe80::c3ce:ae3a:e966:48b8%20
+[21:30:49]    IPv4 Address. . . . . . . . . . . : 10.2.252.5
+[21:30:49]    Subnet Mask . . . . . . . . . . . : 255.255.255.255
+[21:30:49]    Default Gateway . . . . . . . . . : 
+[21:30:49] 
+[21:30:49] Unknown adapter Local Area Connection:
+[21:30:49] 
+[21:30:49]    Media State . . . . . . . . . . . : Media disconnected
+[21:30:49]    Connection-specific DNS Suffix  . : 
+[21:30:49] 
+[21:30:49] Ethernet adapter Ethernet:
+[21:30:49] 
+[21:30:49]    Connection-specific DNS Suffix  . : 
+[21:30:49]    Link-local IPv6 Address . . . . . : fe80::974c:f96f:12dc:e0ca%14
+[21:30:49]    Autoconfiguration IPv4 Address. . : 169.254.161.43
+[21:30:49]    Subnet Mask . . . . . . . . . . . : 255.255.0.0
+[21:30:49]    Default Gateway . . . . . . . . . : 
+[21:30:49] 
+[21:30:49] Wireless LAN adapter Local Area Connection* 1:
+[21:30:49] 
+[21:30:49]    Media State . . . . . . . . . . . : Media disconnected
+[21:30:49]    Connection-specific DNS Suffix  . : 
+[21:30:49] 
+[21:30:49] Wireless LAN adapter Local Area Connection* 2:
+[21:30:49] 
+[21:30:49]    Media State . . . . . . . . . . . : Media disconnected
+[21:30:49]    Connection-specific DNS Suffix  . : 
+[21:30:49] 
+[21:30:49] Wireless LAN adapter WiFi:
+[21:30:49] 
+[21:30:49]    Connection-specific DNS Suffix  . : 
+[21:30:49]    Link-local IPv6 Address . . . . . : fe80::6658:a8fd:3022:bfaf%9
+[21:30:49]    Default Gateway . . . . . . . . . : 
+[21:30:49] 
+[21:30:49] Ethernet adapter Bluetooth Network Connection:
+[21:30:49] 
+[21:30:49]    Media State . . . . . . . . . . . : Media disconnected
+[21:30:49]    Connection-specific DNS Suffix  . : 
+[21:30:49] 
+[21:30:49] > ipconfig /renew
+[21:32:52] 
+[21:32:52] Windows IP Configuration
+[21:32:52] 
+[21:32:52] No operation can be performed on Local Area Connection while it has its media disconnected.
+[21:32:52] An error occurred while renewing interface Ethernet : unable to contact your DHCP server. Request has timed out.
+[21:32:52] No operation can be performed on Local Area Connection* 1 while it has its media disconnected.
+[21:32:52] No operation can be performed on Local Area Connection* 2 while it has its media disconnected.
+[21:32:52] No operation can be performed on Bluetooth Network Connection while it has its media disconnected.
+[21:32:52] 
+[21:32:52] Unknown adapter WMC:
+[21:32:52] 
+[21:32:52]    Connection-specific DNS Suffix  . : 
+[21:32:52]    Link-local IPv6 Address . . . . . : fe80::c3ce:ae3a:e966:48b8%20
+[21:32:52]    IPv4 Address. . . . . . . . . . . : 10.2.252.5
+[21:32:52]    Subnet Mask . . . . . . . . . . . : 255.255.255.255
+[21:32:52]    Default Gateway . . . . . . . . . : 
+[21:32:52] 
+[21:32:52] Unknown adapter Local Area Connection:
+[21:32:52] 
+[21:32:52]    Media State . . . . . . . . . . . : Media disconnected
+[21:32:52]    Connection-specific DNS Suffix  . : 
+[21:32:52] 
+[21:32:53] Ethernet adapter Ethernet:
+[21:32:53] 
+[21:32:53]    Connection-specific DNS Suffix  . : 
+[21:32:53]    Link-local IPv6 Address . . . . . : fe80::974c:f96f:12dc:e0ca%14
+[21:32:53]    Autoconfiguration IPv4 Address. . : 169.254.161.43
+[21:32:53]    Subnet Mask . . . . . . . . . . . : 255.255.0.0
+[21:32:53]    Default Gateway . . . . . . . . . : 
+[21:32:53] 
+[21:32:53] Wireless LAN adapter Local Area Connection* 1:
+[21:32:53] 
+[21:32:53]    Media State . . . . . . . . . . . : Media disconnected
+[21:32:53]    Connection-specific DNS Suffix  . : 
+[21:32:53] 
+[21:32:53] Wireless LAN adapter Local Area Connection* 2:
+[21:32:53] 
+[21:32:53]    Media State . . . . . . . . . . . : Media disconnected
+[21:32:53]    Connection-specific DNS Suffix  . : 
+[21:32:53] 
+[21:32:53] Wireless LAN adapter WiFi:
+[21:32:53] 
+[21:32:53]    Connection-specific DNS Suffix  . : 
+[21:32:53]    Link-local IPv6 Address . . . . . : fe80::6658:a8fd:3022:bfaf%9
+[21:32:53]    IPv4 Address. . . . . . . . . . . : 192.168.18.45
+[21:32:53]    Subnet Mask . . . . . . . . . . . : 255.255.255.0
+[21:32:53]    Default Gateway . . . . . . . . . : 192.168.18.1
+[21:32:53] 
+[21:32:53] Ethernet adapter Bluetooth Network Connection:
+[21:32:53] 
+[21:32:53]    Media State . . . . . . . . . . . : Media disconnected
+[21:32:53]    Connection-specific DNS Suffix  . : 
+[21:32:53] 
+[21:32:53] > ipconfig /flushdns
+[21:32:53] 
+[21:32:53] Windows IP Configuration
+[21:32:53] 
+[21:32:53] Successfully flushed the DNS Resolver Cache.
+[21:32:53] 
+[21:32:53] Naprawa sieci zakończona. Warto rozwaźyć restart systemu.
+[21:33:41] Start naprawy sieci...
+[21:33:41] 
+[21:33:41] > netsh winsock reset
+[21:33:41] 
+[21:33:41] Sucessfully reset the Winsock Catalog.
+[21:33:41] You must restart the computer in order to complete the reset.
+[21:33:41] 
+[21:33:41] 
+[21:33:41] > netsh int ip reset
+[21:33:41] Resetting Compartment Forwarding, OK!
+[21:33:41] Resetting Compartment, OK!
+[21:33:41] Resetting Control Protocol, OK!
+[21:33:41] Resetting Echo Sequence Request, OK!
+[21:33:41] Resetting Global, OK!
+[21:33:41] Resetting Interface, OK!
+[21:33:41] Resetting Anycast Address, OK!
+[21:33:41] Resetting Multicast Address, OK!
+[21:33:41] Resetting Unicast Address, OK!
+[21:33:41] Resetting Neighbor, OK!
+[21:33:41] Resetting Path, OK!
+[21:33:41] Resetting Potential, OK!
+[21:33:41] Resetting Prefix Policy, OK!
+[21:33:41] Resetting Proxy Neighbor, OK!
+[21:33:41] Resetting Route, OK!
+[21:33:41] Resetting Site Prefix, OK!
+[21:33:41] Resetting Subinterface, OK!
+[21:33:41] Resetting Wakeup Pattern, OK!
+[21:33:41] Resetting Resolve Neighbor, OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , failed.
+[21:33:41] Odmowa dost─Öpu.
+[21:33:41] 
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Resetting , OK!
+[21:33:41] Restart the computer to complete this action.
+[21:33:41] 
+[21:33:41] 
+[21:33:41] > ipconfig /release
+[21:33:41] 
+[21:33:41] Windows IP Configuration
+[21:33:41] 
+[21:33:41] No operation can be performed on Local Area Connection* 1 while it has its media disconnected.
+[21:33:41] No operation can be performed on Local Area Connection* 2 while it has its media disconnected.
+[21:33:41] No operation can be performed on Bluetooth Network Connection while it has its media disconnected.
+[21:33:41] 
+[21:33:41] Unknown adapter WMC:
+[21:33:41] 
+[21:33:41]    Connection-specific DNS Suffix  . : 
+[21:33:41]    Link-local IPv6 Address . . . . . : fe80::c3ce:ae3a:e966:48b8%20
+[21:33:41]    IPv4 Address. . . . . . . . . . . : 10.2.252.5
+[21:33:41]    Subnet Mask . . . . . . . . . . . : 255.255.255.255
+[21:33:41]    Default Gateway . . . . . . . . . : 
+[21:33:41] 
+[21:33:41] Unknown adapter Local Area Connection:
+[21:33:41] 
+[21:33:41]    Media State . . . . . . . . . . . : Media disconnected
+[21:33:41]    Connection-specific DNS Suffix  . : 
+[21:33:41] 
+[21:33:41] Ethernet adapter Ethernet:
+[21:33:41] 
+[21:33:41]    Connection-specific DNS Suffix  . : 
+[21:33:41]    Link-local IPv6 Address . . . . . : fe80::974c:f96f:12dc:e0ca%14
+[21:33:41]    Autoconfiguration IPv4 Address. . : 169.254.161.43
+[21:33:41]    Subnet Mask . . . . . . . . . . . : 255.255.0.0
+[21:33:41]    Default Gateway . . . . . . . . . : 
+[21:33:41] 
+[21:33:41] Wireless LAN adapter Local Area Connection* 1:
+[21:33:41] 
+[21:33:41]    Media State . . . . . . . . . . . : Media disconnected
+[21:33:41]    Connection-specific DNS Suffix  . : 
+[21:33:42] 
+[21:33:42] Wireless LAN adapter Local Area Connection* 2:
+[21:33:42] 
+[21:33:42]    Media State . . . . . . . . . . . : Media disconnected
+[21:33:42]    Connection-specific DNS Suffix  . : 
+[21:33:42] 
+[21:33:42] Wireless LAN adapter WiFi:
+[21:33:42] 
+[21:33:42]    Connection-specific DNS Suffix  . : 
+[21:33:42]    Link-local IPv6 Address . . . . . : fe80::6658:a8fd:3022:bfaf%9
+[21:33:42]    Default Gateway . . . . . . . . . : 
+[21:33:42] 
+[21:33:42] Ethernet adapter Bluetooth Network Connection:
+[21:33:42] 
+[21:33:42]    Media State . . . . . . . . . . . : Media disconnected
+[21:33:42]    Connection-specific DNS Suffix  . : 
+[21:33:42] 
+[21:33:42] > ipconfig /renew
+[21:35:47] 
+[21:35:47] Windows IP Configuration
+[21:35:47] 
+[21:35:47] No operation can be performed on Local Area Connection while it has its media disconnected.
+[21:35:47] An error occurred while renewing interface Ethernet : unable to contact your DHCP server. Request has timed out.
+[21:35:47] No operation can be performed on Local Area Connection* 1 while it has its media disconnected.
+[21:35:47] No operation can be performed on Local Area Connection* 2 while it has its media disconnected.
+[21:35:47] No operation can be performed on Bluetooth Network Connection while it has its media disconnected.
+[21:35:47] 
+[21:35:47] Unknown adapter WMC:
+[21:35:47] 
+[21:35:47]    Connection-specific DNS Suffix  . : 
+[21:35:47]    Link-local IPv6 Address . . . . . : fe80::c3ce:ae3a:e966:48b8%20
+[21:35:47]    IPv4 Address. . . . . . . . . . . : 10.2.252.5
+[21:35:47]    Subnet Mask . . . . . . . . . . . : 255.255.255.255
+[21:35:47]    Default Gateway . . . . . . . . . : 
+[21:35:47] 
+[21:35:47] Unknown adapter Local Area Connection:
+[21:35:47] 
+[21:35:47]    Media State . . . . . . . . . . . : Media disconnected
+[21:35:47]    Connection-specific DNS Suffix  . : 
+[21:35:47] 
+[21:35:47] Ethernet adapter Ethernet:
+[21:35:47] 
+[21:35:47]    Connection-specific DNS Suffix  . : 
+[21:35:47]    Link-local IPv6 Address . . . . . : fe80::974c:f96f:12dc:e0ca%14
+[21:35:47]    Autoconfiguration IPv4 Address. . : 169.254.161.43
+[21:35:47]    Subnet Mask . . . . . . . . . . . : 255.255.0.0
+[21:35:47]    Default Gateway . . . . . . . . . : 
+[21:35:47] 
+[21:35:47] Wireless LAN adapter Local Area Connection* 1:
+[21:35:47] 
+[21:35:47]    Media State . . . . . . . . . . . : Media disconnected
+[21:35:47]    Connection-specific DNS Suffix  . : 
+[21:35:47] 
+[21:35:47] Wireless LAN adapter Local Area Connection* 2:
+[21:35:47] 
+[21:35:47]    Media State . . . . . . . . . . . : Media disconnected
+[21:35:47]    Connection-specific DNS Suffix  . : 
+[21:35:47] 
+[21:35:47] Wireless LAN adapter WiFi:
+[21:35:47] 
+[21:35:47]    Connection-specific DNS Suffix  . : 
+[21:35:47]    Link-local IPv6 Address . . . . . : fe80::6658:a8fd:3022:bfaf%9
+[21:35:47]    IPv4 Address. . . . . . . . . . . : 192.168.18.45
+[21:35:47]    Subnet Mask . . . . . . . . . . . : 255.255.255.0
+[21:35:47]    Default Gateway . . . . . . . . . : 192.168.18.1
+[21:35:47] 
+[21:35:47] Ethernet adapter Bluetooth Network Connection:
+[21:35:47] 
+[21:35:47]    Media State . . . . . . . . . . . : Media disconnected
+[21:35:47]    Connection-specific DNS Suffix  . : 
+[21:35:47] 
+[21:35:47] > ipconfig /flushdns
+[21:35:47] 
+[21:35:47] Windows IP Configuration
+[21:35:47] 
+[21:35:47] Successfully flushed the DNS Resolver Cache.
+[21:35:47] 
+[21:35:47] Naprawa sieci zakończona. Warto rozwaźyć restart systemu.

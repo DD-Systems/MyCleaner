@@ -1,0 +1,10 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 19:28:44
+============================================================
+Raport profilu sieci
+============================================================
+Error formatting a string: Wartość indeksu (o wartości początkowej zero) musi być większa od zera lub równa zeru oraz mniejsza niż rozmiar listy argumentów..
+
+Error formatting a string: Wartość indeksu (o wartości początkowej zero) musi być większa od zera lub równa zeru oraz mniejsza niż rozmiar listy argumentów..
+
+Error formatting a string: Wartość indeksu (o wartości początkowej zero) musi być większa od zera lub równa zeru oraz mniejsza niż rozmiar listy argumentów..

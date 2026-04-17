@@ -1,0 +1,25 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 20:15:54
+============================================================
+DD&Systems - Wi-Fi
+============================================================
+Kategoria: Wi-Fi
+Komputer: BOOK-P9LFFL2LV7
+Uzytkownik: Daniel
+Data: 2026-04-15 20:15:54
+
+Status ostatniej operacji:
+ - OPERACJA W TOKU
+
+Komunikat glowny:
+ - Tworzenie raportu kategorii Wi-Fi...
+
+Biezacy log:
+============================================================
+[20:14:06] DD&Systems started.
+[20:14:06] Dostępne moduły: Czyszczenie, Instalacja, Sieć, System, Windows Update, Diagnostyka.
+[20:14:06] Profil systemu: Windows 10
+[20:14:06] Tryb pracy: LIVE / zmiany w systemie sa wykonywane od razu.
+[20:14:06] Odswieźono listę profili Wi-Fi: 82 pozycji.
+[20:14:51] Odswieźono listę profili Wi-Fi: 82 pozycji.
+[20:15:12] Zapisano log: C:\Users\Daniel\OneDrive\Dokumenty\DDSystems_log_20260415_201509.txt

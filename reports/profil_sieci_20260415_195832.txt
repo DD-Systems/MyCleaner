@@ -1,0 +1,117 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 19:58:32
+============================================================
+Raport profilu sieci
+============================================================
+Adaptery: fallback ipconfig /all
+Windows IP Configuration
+   Host Name . . . . . . . . . . . . : BOOK-P9LFFL2LV7
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+Unknown adapter WMC:
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : WireGuard Tunnel
+   Physical Address. . . . . . . . . : 
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::c3ce:ae3a:e966:48b8%20(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.2.252.5(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.255
+   Default Gateway . . . . . . . . . : 
+   DNS Servers . . . . . . . . . . . : 1.1.1.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+Unknown adapter Local Area Connection:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : WireGuard Tunnel #2
+   Physical Address. . . . . . . . . : 
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+Ethernet adapter Ethernet:
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft KM-TEST Loopback Adapter
+   Physical Address. . . . . . . . . : 02-00-4C-4F-4F-50
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::974c:f96f:12dc:e0ca%14(Preferred) 
+   Autoconfiguration IPv4 Address. . : 169.254.161.43(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Default Gateway . . . . . . . . . : 
+   DHCPv6 IAID . . . . . . . . . . . : 419561548
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-49-27-D6-E8-C8-29-F7-4B-EE
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+Wireless LAN adapter Local Area Connection* 1:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : E8-C8-29-F7-4B-EF
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+Wireless LAN adapter Local Area Connection* 2:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : EA-C8-29-F7-4B-EE
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+Wireless LAN adapter WiFi:
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) Wi-Fi 6E AX211 160MHz
+   Physical Address. . . . . . . . . : E8-C8-29-F7-4B-EE
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::6658:a8fd:3022:bfaf%9(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.18.45(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : środa, 15 kwietnia 2026 00:35:36
+   Lease Expires . . . . . . . . . . : środa, 15 kwietnia 2026 20:36:56
+   Default Gateway . . . . . . . . . : 192.168.18.1
+   DHCP Server . . . . . . . . . . . : 192.168.18.1
+   DHCPv6 IAID . . . . . . . . . . . : 149473321
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-49-27-D6-E8-C8-29-F7-4B-EE
+   DNS Servers . . . . . . . . . . . : 213.192.65.1
+                                       8.8.4.4
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+Ethernet adapter Bluetooth Network Connection:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : E8-C8-29-F7-4B-F2
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Windows IP Configuration
+Unknown adapter WMC:
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::c3ce:ae3a:e966:48b8%20
+   IPv4 Address. . . . . . . . . . . : 10.2.252.5
+   Subnet Mask . . . . . . . . . . . : 255.255.255.255
+   Default Gateway . . . . . . . . . : 
+Unknown adapter Local Area Connection:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+Ethernet adapter Ethernet:
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::974c:f96f:12dc:e0ca%14
+   Autoconfiguration IPv4 Address. . : 169.254.161.43
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Default Gateway . . . . . . . . . : 
+Wireless LAN adapter Local Area Connection* 1:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+Wireless LAN adapter Local Area Connection* 2:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+Wireless LAN adapter WiFi:
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::6658:a8fd:3022:bfaf%9
+   IPv4 Address. . . . . . . . . . . : 192.168.18.45
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.18.1
+Ethernet adapter Bluetooth Network Connection:
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+
+Profile: brak danych profilu na tym systemie.

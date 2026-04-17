@@ -1,0 +1,15 @@
+﻿DD&Systems - System report
+============================================================
+Computer: BOOK-P9LFFL2LV7
+Windows: Microsoft Windows 11 Home
+Version: 10.0.26200
+Build: 26200
+Boot: 14.04.2026 21:29:28
+RAM: 15,67 GB
+BIOS: American Megatrends International, LLC. P11RHC.300.260123.HC
+
+Disks:
+Error formatting a string: Wartość indeksu (o wartości początkowej zero) musi być większa od zera lub równa zeru oraz mniejsza niż rozmiar listy argumentów..
+
+Physical disks:
+Error formatting a string: Wartość indeksu (o wartości początkowej zero) musi być większa od zera lub równa zeru oraz mniejsza niż rozmiar listy argumentów..

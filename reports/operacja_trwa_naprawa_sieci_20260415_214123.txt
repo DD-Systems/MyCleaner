@@ -1,0 +1,135 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 21:41:23
+============================================================
+DD&Systems - Operation report
+============================================================
+Operacja: Trwa naprawa sieci...
+Data: 2026-04-15 21:41:23
+Komputer: BOOK-P9LFFL2LV7
+Uzytkownik: Daniel
+
+Wynik:
+ - OPERACJA UDANA
+
+Komunikat:
+ - Naprawa sieci zakończona. Połaćzenie powinno wrócić do pracy.
+
+Log:
+============================================================
+[21:38:53] DD&Systems started.
+[21:38:53] Dostępne moduły: Czyszczenie, Instalacja, Sieć, Wi-Fi, System, Windows Update, Diagnostyka.
+[21:38:53] Profil systemu: Windows 10
+[21:38:53] Tryb pracy: LIVE / zmiany w systemie sa wykonywane od razu.
+[21:38:53] Odswieźono listę profili Wi-Fi: 82 pozycji.
+[21:39:08] Start naprawy sieci...
+[21:39:08] Zapamiłe%tano ostatni profil Wi-Fi: WMC_Bulinki_5G
+[21:39:08] 
+[21:39:08] > netsh winsock reset
+[21:39:08] 
+[21:39:08] Sucessfully reset the Winsock Catalog.
+[21:39:08] You must restart the computer in order to complete the reset.
+[21:39:08] 
+[21:39:08] 
+[21:39:08] > netsh int ip reset
+[21:39:08] Resetting Compartment Forwarding, OK!
+[21:39:08] Resetting Compartment, OK!
+[21:39:08] Resetting Control Protocol, OK!
+[21:39:08] Resetting Echo Sequence Request, OK!
+[21:39:08] Resetting Global, OK!
+[21:39:08] Resetting Interface, OK!
+[21:39:08] Resetting Anycast Address, OK!
+[21:39:08] Resetting Multicast Address, OK!
+[21:39:08] Resetting Unicast Address, OK!
+[21:39:08] Resetting Neighbor, OK!
+[21:39:08] Resetting Path, OK!
+[21:39:08] Resetting Potential, OK!
+[21:39:08] Resetting Prefix Policy, OK!
+[21:39:08] Resetting Proxy Neighbor, OK!
+[21:39:08] Resetting Route, OK!
+[21:39:08] Resetting Site Prefix, OK!
+[21:39:08] Resetting Subinterface, OK!
+[21:39:08] Resetting Wakeup Pattern, OK!
+[21:39:08] Resetting Resolve Neighbor, OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , failed.
+[21:39:08] Odmowa dost─Öpu.
+[21:39:08] 
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Resetting , OK!
+[21:39:08] Restart the computer to complete this action.
+[21:39:08] 
+[21:39:08] 
+[21:39:08] > ipconfig /flushdns
+[21:39:08] 
+[21:39:08] Windows IP Configuration
+[21:39:08] 
+[21:39:08] Successfully flushed the DNS Resolver Cache.
+[21:39:08] 
+[21:39:08] > ipconfig /registerdns
+[21:39:11] 
+[21:39:11] Windows IP Configuration
+[21:39:11] 
+[21:39:11] Registration of the DNS resource records for all adapters of this computer has been initiated. Any errors will be reported in the Event Viewer in 15 minutes.
+[21:39:11] 
+[21:39:11] > netsh int ip reset
+[21:39:11] Resetting Compartment Forwarding, OK!
+[21:39:11] Resetting Compartment, OK!
+[21:39:11] Resetting Control Protocol, OK!
+[21:39:11] Resetting Echo Sequence Request, OK!
+[21:39:11] Resetting Global, OK!
+[21:39:11] Resetting Interface, OK!
+[21:39:11] Resetting Anycast Address, OK!
+[21:39:11] Resetting Multicast Address, OK!
+[21:39:11] Resetting Unicast Address, OK!
+[21:39:11] Resetting Neighbor, OK!
+[21:39:11] Resetting Path, OK!
+[21:39:11] Resetting Potential, OK!
+[21:39:11] Resetting Prefix Policy, OK!
+[21:39:11] Resetting Proxy Neighbor, OK!
+[21:39:11] Resetting Route, OK!
+[21:39:11] Resetting Site Prefix, OK!
+[21:39:11] Resetting Subinterface, OK!
+[21:39:11] Resetting Wakeup Pattern, OK!
+[21:39:11] Resetting Resolve Neighbor, OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , failed.
+[21:39:11] Odmowa dost─Öpu.
+[21:39:11] 
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Resetting , OK!
+[21:39:11] Restart the computer to complete this action.
+[21:39:11] 
+[21:41:20] 
+[21:41:20] Windows IP Configuration
+[21:41:20] 
+[21:41:20] No operation can be performed on Local Area Connection while it has its media disconnected.
+[21:41:20] An error occurred while renewing interface Ethernet : Operacja została anulowana przez użytkownika.
+[21:41:20] 
+[21:41:20] No operation can be performed on WiFi while it has its media disconnected.
+[21:41:20] No operation can be performed on Bluetooth Network Connection while it has its media disconnected.
+[21:41:20] Prób%a ponownego połaćzenia z Wi-Fi: WMC_Bulinki_5G
+[21:41:20] The Wireless AutoConfig Service (wlansvc) is not running.
+[21:41:23] 
+[21:41:23] Naprawa sieci zakończona. Połaćzenie powinno wrócić do pracy.

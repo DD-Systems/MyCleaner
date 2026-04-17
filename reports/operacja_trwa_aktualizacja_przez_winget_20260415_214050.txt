@@ -1,0 +1,68 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 21:40:50
+============================================================
+DD&Systems - Operation report
+============================================================
+Operacja: Trwa aktualizacja przez winget...
+Data: 2026-04-15 21:40:50
+Komputer: BOOK-P9LFFL2LV7
+Uzytkownik: Daniel
+
+Wynik:
+ - OPERACJA UDANA
+
+Komunikat:
+ - Aktualizacja przez winget zakończona.
+
+Log:
+============================================================
+[21:40:13] DD&Systems started.
+[21:40:13] Dostępne moduły: Czyszczenie, Instalacja, Sieć, Wi-Fi, System, Windows Update, Diagnostyka.
+[21:40:13] Profil systemu: Windows 10
+[21:40:13] Tryb pracy: LIVE / zmiany w systemie sa wykonywane od razu.
+[21:40:13] Nie znaleziono zapisanych profili Wi-Fi.
+[21:40:33] Start czyszczenia plików tymczasowych...
+[21:40:33] Temp użytkownika: 169,46 MB
+[21:40:33] Windows Temp: 668,13 KB
+[21:40:33] Cache Windows Update: 0 B
+[21:40:33] Prefetch: 498,67 KB
+[21:40:33] Czyszczenie zakończone. Zwolniono około: 179,46 MB
+[21:40:43] Info: winget upgrade --all aktualizuje zainstalowane programy z repozytoriów winget.
+[21:40:43] Bezpieczeństwo: zwykle jest to bezpieczne, ale częśc% aktualizacji moźe zamkn%ać uruchomione aplikacje, zmienić ich wersję lub wymagać restartu.
+[21:40:43] Start aktualizacji przez winget...
+[21:40:43] 
+[21:40:43] > winget upgrade --all --include-unknown --accept-source-agreements --accept-package-agreements
+[21:40:50] 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]    | 
+[21:40:50]    / 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]    | 
+[21:40:50]    / 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]    | 
+[21:40:50]    / 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]    | 
+[21:40:50]    / 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]    | 
+[21:40:50]    / 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]                                                                                                                         
+[21:40:50] Failed in attempting to update the source: winget
+[21:40:50] 
+[21:40:50]    - 
+[21:40:50]    \ 
+[21:40:50]                                                                                                                         
+[21:40:50] An unexpected error occurred while executing the command: 
+[21:40:50] InternetOpenUrl() failed.
+[21:40:50] 0x80072ee7 : unknown error
+[21:40:50] 
+[21:40:50] Aktualizacja przez winget zakończona.

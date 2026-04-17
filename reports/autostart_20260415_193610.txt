@@ -1,0 +1,20 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 19:36:10
+============================================================
+Raport autostartu
+============================================================
+
+Folder: C:\Users\Daniel\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+ - desktop.ini
+ - Streamlit.lnk
+
+Folder: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup
+ - desktop.ini
+ - RustDesk Tray.lnk
+
+Registry: HKCU:\Software\Microsoft\Windows\CurrentVersion\Run
+ - brak lub brak dostepu
+
+Registry: HKLM:\Software\Microsoft\Windows\CurrentVersion\Run
+
+Registry: HKLM:\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Run

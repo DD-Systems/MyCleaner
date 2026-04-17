@@ -1,0 +1,22 @@
+﻿Tryb pracy: LIVE / ZMIANY WLACZONE
+Data zapisu: 2026-04-15 19:43:15
+============================================================
+DD&Systems - Operation report
+============================================================
+Operacja: Tworzenie raportu autostartu...
+Data: 2026-04-15 19:43:15
+Komputer: BOOK-P9LFFL2LV7
+Uzytkownik: Daniel
+
+Wynik:
+ - OPERACJA UDANA
+
+Komunikat:
+ - Operacja zakończona pomyślnie. Raport autostartu zapisano: D:\projekty\dupa\windows-cleaner\reports\autostart_20260415_194315.txt
+
+Log:
+============================================================
+[19:43:06] DD&Systems started.
+[19:43:06] Dostępne moduły: Czyszczenie, Instalacja, Sieć, System, Diagnostyka.
+[19:43:06] Tryb pracy: LIVE / zmiany w systemie sa wykonywane od razu.
+[19:43:15] Zapisano raport: D:\projekty\dupa\windows-cleaner\reports\autostart_20260415_194315.txt

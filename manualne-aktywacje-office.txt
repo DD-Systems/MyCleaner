@@ -1,0 +1,49 @@
+RĘCZNE AKTYWACJE - MICROSOFT OFFICE
+
+Ten projekt przechowuje wyłącznie legalne sposoby aktywacji i diagnostyki Office.
+Nie używaj nieautoryzowanych serwerów KMS ani metod omijających licencję.
+
+1. Microsoft 365 / Office powiązany z kontem
+
+- Otwórz dowolną aplikację Office, np. Word
+- Wejdź w Konto
+- Zaloguj się na konto Microsoft, do którego przypisana jest licencja
+- Poczekaj na zakończenie aktywacji
+
+2. Klucz produktu
+
+- Otwórz aplikację Office
+- Wejdź w Konto
+- Wybierz opcję zmiany klucza produktu
+- Wprowadź legalny klucz przypisany do zakupionej wersji
+
+3. Firmowy KMS lub MAK
+
+- Używaj wyłącznie serwera KMS udostępnionego przez własną organizację
+- Jeśli firma korzysta z MAK, aktywację wykonuj zgodnie z procedurą działu IT
+
+4. Diagnostyka z wiersza poleceń uruchomionego jako administrator
+
+Przejdź do katalogu Office:
+
+cd /d %ProgramFiles%\Microsoft Office\Office16
+
+lub:
+
+cd /d %ProgramFiles(x86)%\Microsoft Office\Office16
+
+Sprawdzenie statusu licencji:
+
+cscript ospp.vbs /dstatus
+
+Sprawdzenie zainstalowanych kluczy i kanału licencjonowania:
+
+cscript ospp.vbs /dstatusall
+
+5. Gdy aktywacja nie działa
+
+- sprawdź połączenie z Internetem
+- sprawdź datę i godzinę systemową
+- zaloguj się ponownie do konta Microsoft 365
+- upewnij się, że używany klucz odpowiada właściwej edycji Office
+- przy aktywacji firmowej skontaktuj się z administratorem IT
